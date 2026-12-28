@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FruitBuzz AI — Studio vidéo</title>
+<style>
+:root{--bg:#09090d;--panel:#15151d;--panel2:#20202a;--line:#30303c;--muted:#a3a3b2;--blue:#168cff;--green:#42efa0;--pink:#ff168b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% -10%,#45152f 0,transparent 35%),var(--bg);color:#f7f7fb;font:16px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:18px max(20px,calc((100vw - 1120px)/2));border-bottom:1px solid #ffffff16;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:#0b0b10df;backdrop-filter:blur(16px);z-index:5}
+.logo{font-size:21px;font-weight:850;letter-spacing:-.7px}.logo span{color:var(--green)}.tag{color:var(--muted);font-size:12px;letter-spacing:1.6px}
+main{max-width:1120px;margin:auto;padding:34px 20px 70px}.hero{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:24px}.eyebrow{color:var(--green);font-weight:750;font-size:12px;letter-spacing:1.5px}.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.03;letter-spacing:-2px;margin:9px 0}.hero p{color:var(--muted);max-width:620px;margin:10px 0 0}.pill{border:1px solid #155c43;background:#092419;color:var(--green);border-radius:999px;padding:8px 13px;font-size:12px;white-space:nowrap}
+.layout{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.panel{background:linear-gradient(145deg,#17171f,#111116);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 18px 60px #0005}.panel h2{font-size:20px;margin:0 0 18px;letter-spacing:-.4px}.field{margin:17px 0}.field label{display:block;color:#c5c5d0;font-size:13px;font-weight:700;margin-bottom:8px}textarea,select,input{width:100%;border:1px solid #393945;background:#09090e;color:#f5f5fa;border-radius:12px;padding:13px 14px;font:inherit;outline:none}textarea{min-height:130px;resize:vertical}select:focus,textarea:focus{border-color:var(--blue)}.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.choice{padding:11px 8px;text-align:center;border:1px solid var(--line);background:#101017;color:#ddd;border-radius:12px;cursor:pointer;font-size:13px}.choice.active{border-color:var(--blue);background:#10233b;color:#fff;box-shadow:inset 0 0 0 1px #168cff55}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.check{display:flex;gap:10px;align-items:center;color:#ddd;font-size:14px}.check input{width:18px;height:18px;accent-color:var(--green)}button{border:0;border-radius:12px;padding:14px 18px;font:inherit;font-weight:800;cursor:pointer}.primary{width:100%;color:#fff;background:linear-gradient(100deg,#087dff,#ed168d);box-shadow:0 9px 30px #a0168b33}.primary:hover{filter:brightness(1.12)}.hint{color:var(--muted);font-size:12px;margin-top:12px}.preview{min-height:460px;display:flex;flex-direction:column}.screen{flex:1;min-height:330px;border-radius:17px;overflow:hidden;position:relative;background:radial-gradient(circle at 50% 35%,#663b39,#211c2c 46%,#0b0b11 80%);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}.fruit{font-size:100px;filter:drop-shadow(0 15px 20px #0008);animation:float 3s ease-in-out infinite}.screen h3{margin:0;font-size:24px}.screen p{color:#e1dbe6;margin:8px 0}.screen .caption{position:absolute;bottom:22px;left:15px;right:15px;background:#000a;border-radius:8px;padding:8px;font-weight:800;text-shadow:0 2px 3px #000}.screen .watermark{position:absolute;top:15px;left:15px;color:#ffffffb8;font-size:11px;letter-spacing:1.5px}@keyframes float{50%{transform:translateY(-13px) rotate(3deg)}}.status{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin:13px 2px}.progress{height:6px;border-radius:10px;background:#30303b;overflow:hidden}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--green),var(--blue));transition:width .5s}.below{margin-top:20px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.mini{background:#121219;border:1px solid var(--line);border-radius:14px;padding:15px}.mini b{display:block;font-size:20px}.mini span{color:var(--muted);font-size:12px}.notice{margin-top:18px;padding:13px 15px;border:1px solid #4d3b20;background:#211b11;color:#d9c49b;border-radius:12px;font-size:12px}.footer{color:#777786;text-align:center;font-size:12px;margin-top:30px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.hero{align-items:start;flex-direction:column}.preview{min-height:400px}.below{grid-template-columns:1fr 1fr 1fr}.panel{padding:17px}}
+</style>
+</head>
+<body>
+<header><div><div class="logo">🍓 FruitBuzz <span>AI</span></div><div class="tag">VIRAL VIDEO STUDIO</div></div><div class="pill">● STUDIO CRÉATIF</div></header>
+<main>
+<section class="hero"><div><div class="eyebrow">TON UNIVERS. TON HISTOIRE. TA VIDÉO.</div><h1>Crée une vidéo<br><span style="color:var(--green)">qui fait le buzz.</span></h1><p>Transforme une idée en aventure de fruits animés : storyboard, narration française, sous-titres et format vertical prêt pour les réseaux.</p></div><div class="pill">FORMAT 9:16 · MP4</div></section>
+<div class="layout">
+<section class="panel">
+<h2>✨ Paramètres de création</h2>
+<div class="field"><label for="story">Ton idée ou ton scénario</label><textarea id="story" placeholder="Ex. Une fraise rêve de devenir célèbre, mais une banane jalouse prépare un piège...">Une fraise rêve de devenir célèbre, mais une banane jalouse prépare un piège. Un avocat va l'aider à révéler la vérité.</textarea></div>
+<div class="field"><label>Durée de la vidéo</label><div class="choices" data-group="duration"><button class="choice" data-value="30">30 secondes</button><button class="choice active" data-value="45">45 secondes</button><button class="choice" data-value="75">75 secondes</button></div></div>
+<div class="field"><label>Style visuel</label><select id="style"><option>Animation 3D façon film familial</option><option>3D cartoon très expressif</option><option>3D hyper-réaliste cinématique</option><option>Anime coloré</option></select></div>
+<div class="two">
+<div class="field"><label>Voix off française</label><select id="voice"><option>Féminine — chaleureuse</option><option>Masculine — dynamique</option><option>Féminine — énergique</option><option>Masculine — grave et cinématique</option></select></div>
+<div class="field"><label>Qualité d'export</label><select id="quality"><option>1080p — Full HD</option><option>720p — HD</option><option>4K — Ultra HD</option></select></div>
+</div>
+<div class="field"><label>Options audio & texte</label><label class="check"><input id="subs" type="checkbox" checked> Sous-titres français synchronisés</label><label class="check" style="margin-top:10px"><input id="music" type="checkbox" checked> Musique et effets sonores</label></div>
+<button class="primary" id="generate">⚡ Préparer mon storyboard</button>
+<div class="hint">Prototype d'interface : la génération vidéo, la voix et l'export nécessitent de connecter des services IA.</div>
+</section>
+<section class="panel preview">
+<h2>🎬 Aperçu du projet</h2>
+<div class="screen"><div class="watermark">FRUITBUZZ ORIGINAL</div><div><div class="fruit" id="fruit">🍓</div><h3 id="previewTitle">La fraise veut briller !</h3><p id="previewSub">Une histoire pleine de surprises…</p></div><div class="caption" id="subtitle">« Cette fois, je vais devenir une star ! »</div></div>
+<div class="status"><span id="status">En attente de ton scénario</span><span id="percent">0%</span></div><div class="progress"><div class="bar" id="bar"></div></div>
+<div class="below"><div class="mini"><b id="sceneCount">5</b><span>Scènes prévues</span></div><div class="mini"><b id="durationOut">45 s</b><span>Durée cible</span></div><div class="mini"><b>9:16</b><span>Format vertical</span></div></div>
+</section>
+</div>
+<div class="notice">🔒 <b>À savoir :</b> ce site est un prototype front-end. Pour produire de vrais fichiers MP4, il faudra connecter un moteur de génération vidéo, un service de voix française, un système de sous-titres et un stockage sécurisé des clés API côté serveur. Les durées affichées sont des durées de vidéo finale, pas une promesse de génération instantanée.</div>
+<div class="footer">FruitBuzz AI · Studio de création vidéo · Prototype</div>
+</main>
+<script>
+const groups=document.querySelectorAll('[data-group]');let duration='45';
+groups.forEach(g=>g.querySelectorAll('.choice').forEach(b=>b.addEventListener('click',()=>{g.querySelectorAll('.choice').forEach(x=>x.classList.remove('active'));b.classList.add('active');duration=b.dataset.value;document.getElementById('durationOut').textContent=duration+' s';document.getElementById('sceneCount').textContent=duration==='30'?'4':duration==='45'?'5':'8';})));
+document.getElementById('generate').addEventListener('click',()=>{
+ const story=document.getElementById('story').value.trim();if(!story){alert('Écris ton idée ou ton scénario avant de continuer.');return;}
+ const btn=document.getElementById('generate'),bar=document.getElementById('bar'),status=document.getElementById('status'),pct=document.getElementById('percent');
+ btn.disabled=true;btn.textContent='✨ Préparation du storyboard…';bar.style.width='0%';let n=0;
+ document.getElementById('previewTitle').textContent=story.length>34?story.slice(0,34)+'…':story;
+ document.getElementById('previewSub').textContent=document.getElementById('style').value;
+ document.getElementById('subtitle').textContent=document.getElementById('subs').checked?'Sous-titres français activés':'Sous-titres désactivés';
+ document.getElementById('durationOut').textContent=duration+' s';
+ const timer=setInterval(()=>{n+=10;bar.style.width=n+'%';pct.textContent=n+'%';status.textContent=n<100?'Préparation de l’aperçu…':'Storyboard de démonstration prêt';
+ if(n>=100){clearInterval(timer);btn.disabled=false;btn.textContent='⚡ Préparer mon storyboard';}
+ },130);
+});
+</script>
+</body></html>
